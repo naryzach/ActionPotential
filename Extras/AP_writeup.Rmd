@@ -52,7 +52,7 @@ source("vars.R")
     parameters as described below
 -   The objective function for scoring the efficacy of a model when
     compared to wild-type action potential data is defined over the
-    entire domain of the experimental data with a strong bias towards
+    entire domain of the experimental data with a strong bias toward
     correct fitting of the peak.
     -   In practice this is done by taking the sum of the differences
         squared before and after the depolarization/repolarization phase
@@ -165,7 +165,7 @@ source("vars.R")
     stimulation.
 -   It appears that a large portion of the issues with fitting can be attributed to the quality of the fitting of the foot. That is to say that the closer the model of the foot is to the experimental foot, the speed and quality of optimization appears to improve.
 -   A number of parameters from the original equations can be removed because they are mathematically redundant (and cause idenitfiability issues). Even once all of the parameters that can resonably be accounted for mathematically are removed (or replaced with different variables), there are still identifiability issues. Moving forward, a subset of the parameters can be held constant to better understand the the requirements for the reasonable uniqueness of the system.
--  I have been testing with splitting up the optimization into two parts (the first that deals with only optimizing the sodium parameters and the second that focuses soley on the potassium parameters). The initial reuslts that optimised K then Na showed promissing results such that $G_Na$ was about 141, 85, 83 for WT, P, and EPN respectively which is exactly what is expected based on the level of steric hinderenace that is caused by the mutation in the Na-channel that reduce the binding affinity of TTX.
+-  I have been testing with splitting up the optimization into two parts (the first that deals with only optimizing the sodium parameters and the second that focuses soley on the potassium parameters). The initial reuslts that optimized K then Na showed promissing results such that $G_Na$ was about 141, 85, 83 for WT, P, and EPN respectively which is exactly what is expected based on the level of steric hinderenace that is caused by the mutation in the Na-channel that reduce the binding affinity of TTX.
     -   However, the fits of these model were not vidually good exept for the depolatization phase (and even that was inconsistent). 
     -   Futhermore, after continued fitting with only the K parameters, the the fits only appreared mildly better; but obviously the Na parameters were the same since they were not nvolved in the optimization routine. 
         -   This porcess can likely be continued cyclically to hone in the quality of the trace fit by switching between K and Na parameters.
@@ -337,7 +337,7 @@ values of the stated parameters.
     action potential by varying the time at which the "stimulus" is
     generated
     -   The stimulus, in this, case is meant to model the propagation of
-        ion flow towards a data-collection site in the *Thamnophis*
+        ion flow toward a data-collection site in the *Thamnophis*
         muscle tissue rather than to emulate an external voltage applied
         to the tissue. This is why this foot-finding approach is used.
     -   With the stimulus fixed to the foot of the action potential, the
